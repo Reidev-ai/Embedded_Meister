@@ -177,18 +177,29 @@ private:
 
     static void Help (const httplib::Request&, httplib::Response& res){
         res.set_content(
-            "["
-                R"({"command":"help","json_structure":null},)"
-                R"({"command":"health","json_structure":null},)"
-                R"({"command":"status","json_structure":null,"response":{"cpu":"100","search_queue":"5"}},)"
-                R"({"command":"subject_map","json_structure":null},)"
-
-                R"({"command":"search","json_structure":{"Key":["string1","string2"]}},)"
-
-                R"({"command":"syllabus","json_structure":{"year":"","":"","id":""}},)"
-
-                R"({"command":"student_handbook","json_structure":{"start_pdf_page":0,"end_pdf_page":0}})"
-            "]",
+            R"json({
+                "endpoints": [
+                    {"method": "GET", "path": "/help", "description": "API の使い方を表示"},
+                    {"method": "GET", "path": "/health", "description": "API の稼働を確認"},
+                    {"method": "GET", "path": "/status", "description": "CPU 使用率と検索処理の状況を取得"},
+                    {"method": "GET", "path": "/subject_map", "description": "科目マップを JSON で取得"},
+                    {"method": "GET", "path": "/search", "description": "検索は実装中。現在は result に null を返す"},
+                    {"method": "GET", "path": "/syllabus", "description": "指定した科目のシラバスを JSON で取得",
+                    "required_query": {
+                        "year": "年度。例 2026",
+                        "department": "学科コード。例 J",
+                        "id": "科目 ID。例 1001"
+                    },
+                    "example": "/syllabus?year=2026&department=J&id=1001",
+                    "errors": {
+                        "400": "必須パラメータがないか空欄",
+                        "404": "シラバスファイルを開けなかった"
+                    }
+                    },
+                    {"method": "GET", "path": "/student_handbook", "description": "学生便覧を PDF で取得"}
+                ]
+                }
+                )json",
             "application/json"
         );
 
@@ -257,16 +268,46 @@ private:
     }
 
     static void syllabus (const httplib::Request& req, httplib::Response& res){
-        req["year"];
-        req["id"];
-        
+        std::string year       = req.get_param_value("year");
+        std::string department = req.get_param_value("department");
+        std::string ID         = req.get_param_value("id");
 
+        if (year.empty() || department.empty() || ID.empty()) {
+            Log("INFO", "Called syllabus. Input is invalid.");
+            res.status = 400;
+            res.set_content(
+                R"("error":"Input is invalid")",
+                "application/json"
+            );
+            return;
+        }
 
-        res.set_content(
-            R"({"syllabus":null})",
-            "application/json"
+        char path[512];
+        snprintf(
+            path, sizeof(path),
+            "../assets/syllabus/%s/%s/%s.json",
+            year.c_str(), department.c_str(), ID.c_str()
         );
-        Log("INFO", "Called syllabus.");
+
+        res.set_file_content(path, "application/json");
+
+        char TEXT[1024];
+
+        if (!access(path, F_OK)) {
+            snprintf(
+                TEXT, sizeof(path),
+                "Called syllabus. Found:%s",
+                path
+            );
+        } else {
+            snprintf(
+                TEXT, sizeof(path),
+                "Called syllabus. Not Found:%s",
+                path
+            );
+        }
+
+        Log("INFO", TEXT);
     }
 
     static void student_handbook (const httplib::Request&, httplib::Response& res){
@@ -307,13 +348,14 @@ private:
 };
 
 int main () {
-    Config::Read();
+    Config::Read(); Log("INFO", "Load Config.");
 
     //Setup::setup();
 
-    std::thread(Server_status_check).detach();
+    std::thread(Server_status_check).detach(); Log("INFO", "start getting status.");
 
-    Handle::Setup();
+    Handle::Setup(); Log("INFO", "start API handler.");
 
+    Log("INFO", "Complete to setup.");
     return Handle::server.listen("127.0.0.1", Config::Port) ? EXIT_SUCCESS : EXIT_FAILURE;
 }
