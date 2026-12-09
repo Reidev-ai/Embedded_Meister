@@ -1,0 +1,262 @@
+{
+  "info": {
+    "学校": "東京工業高等専門学校",
+    "開講年度": "令和07年度 (2025年度)",
+    "授業科目": "プログラミング応用",
+    "科目番号": "30350",
+    "科目区分": "専門 / 必修",
+    "授業形態": "授業",
+    "単位の種別と単位数": "学修単位: 2",
+    "開設学科": "電子工学科",
+    "対象学年": "4",
+    "開設期": "前期",
+    "週時間数": "2",
+    "教科書/教材": "Sharing slide materials",
+    "担当教員": "姜 玄浩"
+  },
+  "sections": {
+    "科目基礎情報": "学校 東京工業高等専門学校 開講年度 令和07年度 (2025年度) 授業科目 プログラミング応用 科目番号 30350 科目区分 専門 / 必修 授業形態 授業 単位の種別と単位数 学修単位: 2 開設学科 電子工学科 対象学年 4 開設期 前期 週時間数 2 教科書/教材 Sharing slide materials 担当教員 姜 玄浩\n\n到達目標 To learn the Python programming language and be able to perform basic programming. ルーブリック Ideal Level Standard Level Minimum achievement level (acceptable) Unacceptable Level Achievement 1 Can explain Python syntax in detail. Can Python syntax explain. Can explain Python syntax briefly. Cannot Python syntax explain. Achievement 2 Can do Python programming. Can do simple Python programming. Can do simple Python programming. Cannot do simple Python programming. 学科の到達目標項目との関係 教育方法等 概要: Python is widely used for its ease of learning and high productivity. Understanding and being able to program in this language enables applications in many fields including numerical computation. 授業の進め方・方法: Programming exercises are conducted using computers, starting with the basics of the Python language. Repeated exercises aim to deepen understanding and improve skills. This course, being for academic credit, will include pre-class and post-class learning activities such as reports and online tests. Pre-class and post-class learning will include preparation and review. 注意点: 1. Be able to perform basic computer operations. 2. Bring a laptop. 3. Need to improve typing speed. (Please practice typing on your own) (Free typing practice materials: https://manabi.benesse.ne.jp/gakushu/typing/) 授業の属性・履修上の区分 アクティブラーニング ICT 利用 遠隔授業対応 実務経験のある教員による授業 授業計画 週 授業内容 週ごとの到達目標 前期 1stQ 1週 Introduction to Python, development environment, concept of algorithms Understand the concept of algorithms and the development environment. 2週 Memory and variables, practice with print statements and variable declarations Understand the usage of print, memory, and variables. 3週 Basic operations, numeric and string types Understand operations, handling of string types. 4週 Handling of string types Understand handling of string types. 5週 Handling of lists Understand handling of lists. 6週 Tuples, dictionaries Understand handling of tuples and dictionaries. 7週 Addition to dictionary types, set types, if statements Understand handling of dictionaries, sets, and basic if statements. 8週 Midterm exam period 2ndQ 9週 Practice with if statements, for loops Understand control statements and repetition, able to use them. 10週 while loops, functions(1) Understand while loops, basic functions, and handling of external agencies. 11週 functions(2), Coding Conventions, exception handling Understand functions and Coding Conventions 12週 Exception handling, Debugging, Objective-Oriented Programming, classes Understand the concepts of exception handling, debugging, OOP and handling of classes 13週 modules, packages Understand modules and packages. 14週 Adding packages, file handling Understand packages, file handling, and CSV. 15週 Web Scraping Understand Web Scraping. 16週 Final Exam モデルコアカリキュラムの学習内容と到達目標 分類 分野 学習内容 学習内容の到達目標 到達レベル 授業週 基礎的能力 工学基礎 情報リテラシー 情報リテラシー 情報を適切に収集・処理・発信するための基礎的な知識を活用できる。 3 同一の問題に対し、それを解決できる複数のアルゴリズムが存在しうることを知っている。 3 与えられた基本的な問題を解くための適切なアルゴリズムを構築することができる。 3 任意のプログラミング言語を用いて、構築したアルゴリズムを実装できる。 3 評価割合 Examination Assignments 合計 総合評価割合 60 40 100 Basic Proficiency 30 20 50 Specialized Proficiency 30 20 50",
+    "到達目標": "To learn the Python programming language and be able to perform basic programming.",
+    "ルーブリック": "Ideal Level Standard Level Minimum achievement level (acceptable) Unacceptable Level Achievement 1 Can explain Python syntax in detail. Can Python syntax explain. Can explain Python syntax briefly. Cannot Python syntax explain. Achievement 2 Can do Python programming. Can do simple Python programming. Can do simple Python programming. Cannot do simple Python programming.",
+    "学科の到達目標項目との関係": "",
+    "教育方法等": "概要: Python is widely used for its ease of learning and high productivity. Understanding and being able to program in this language enables applications in many fields including numerical computation. 授業の進め方・方法: Programming exercises are conducted using computers, starting with the basics of the Python language. Repeated exercises aim to deepen understanding and improve skills. This course, being for academic credit, will include pre-class and post-class learning activities such as reports and online tests. Pre-class and post-class learning will include preparation and review. 注意点: 1. Be able to perform basic computer operations. 2. Bring a laptop. 3. Need to improve typing speed. (Please practice typing on your own) (Free typing practice materials: https://manabi.benesse.ne.jp/gakushu/typing/)",
+    "授業の属性・履修上の区分": "アクティブラーニング ICT 利用 遠隔授業対応 実務経験のある教員による授業",
+    "授業計画": "週 授業内容 週ごとの到達目標 前期 1stQ 1週 Introduction to Python, development environment, concept of algorithms Understand the concept of algorithms and the development environment. 2週 Memory and variables, practice with print statements and variable declarations Understand the usage of print, memory, and variables. 3週 Basic operations, numeric and string types Understand operations, handling of string types. 4週 Handling of string types Understand handling of string types. 5週 Handling of lists Understand handling of lists. 6週 Tuples, dictionaries Understand handling of tuples and dictionaries. 7週 Addition to dictionary types, set types, if statements Understand handling of dictionaries, sets, and basic if statements. 8週 Midterm exam period 2ndQ 9週 Practice with if statements, for loops Understand control statements and repetition, able to use them. 10週 while loops, functions(1) Understand while loops, basic functions, and handling of external agencies. 11週 functions(2), Coding Conventions, exception handling Understand functions and Coding Conventions 12週 Exception handling, Debugging, Objective-Oriented Programming, classes Understand the concepts of exception handling, debugging, OOP and handling of classes 13週 modules, packages Understand modules and packages. 14週 Adding packages, file handling Understand packages, file handling, and CSV. 15週 Web Scraping Understand Web Scraping. 16週 Final Exam",
+    "モデルコアカリキュラムの学習内容と到達目標": "分類 分野 学習内容 学習内容の到達目標 到達レベル 授業週 基礎的能力 工学基礎 情報リテラシー 情報リテラシー 情報を適切に収集・処理・発信するための基礎的な知識を活用できる。 3 同一の問題に対し、それを解決できる複数のアルゴリズムが存在しうることを知っている。 3 与えられた基本的な問題を解くための適切なアルゴリズムを構築することができる。 3 任意のプログラミング言語を用いて、構築したアルゴリズムを実装できる。 3",
+    "評価割合": "Examination Assignments 合計 総合評価割合 60 40 100 Basic Proficiency 30 20 50 Specialized Proficiency 30 20 50"
+  },
+  "tables": [
+    [
+      [
+        "学校",
+        "東京工業高等専門学校",
+        "開講年度",
+        "令和07年度 (2025年度)"
+      ],
+      [
+        "授業科目",
+        "プログラミング応用"
+      ],
+      [
+        "科目番号",
+        "30350",
+        "科目区分",
+        "専門 / 必修"
+      ],
+      [
+        "授業形態",
+        "授業",
+        "単位の種別と単位数",
+        "学修単位: 2"
+      ],
+      [
+        "開設学科",
+        "電子工学科",
+        "対象学年",
+        "4"
+      ],
+      [
+        "開設期",
+        "前期",
+        "週時間数",
+        "2"
+      ],
+      [
+        "教科書/教材",
+        "Sharing slide materials"
+      ],
+      [
+        "担当教員",
+        "姜 玄浩"
+      ]
+    ],
+    [
+      [
+        "",
+        "Ideal Level",
+        "Standard Level",
+        "Minimum achievement level (acceptable)",
+        "Unacceptable Level"
+      ],
+      [
+        "Achievement 1",
+        "Can explain Python syntax in detail.",
+        "Can Python syntax explain.",
+        "Can explain Python syntax briefly.",
+        "Cannot Python syntax explain."
+      ],
+      [
+        "Achievement 2",
+        "Can do Python programming.",
+        "Can do simple Python programming.",
+        "Can do simple Python programming.",
+        "Cannot do simple Python programming."
+      ]
+    ],
+    [
+      [
+        "",
+        "",
+        "週",
+        "授業内容",
+        "週ごとの到達目標"
+      ],
+      [
+        "前期"
+      ],
+      [
+        "1stQ"
+      ],
+      [
+        "1週",
+        "Introduction to Python, development environment, concept of algorithms",
+        "Understand the concept of algorithms and the development environment."
+      ],
+      [
+        "2週",
+        "Memory and variables, practice with print statements and variable declarations",
+        "Understand the usage of print, memory, and variables."
+      ],
+      [
+        "3週",
+        "Basic operations, numeric and string types",
+        "Understand operations, handling of string types."
+      ],
+      [
+        "4週",
+        "Handling of string types",
+        "Understand handling of string types."
+      ],
+      [
+        "5週",
+        "Handling of lists",
+        "Understand handling of lists."
+      ],
+      [
+        "6週",
+        "Tuples, dictionaries",
+        "Understand handling of tuples and dictionaries."
+      ],
+      [
+        "7週",
+        "Addition to dictionary types, set types, if statements",
+        "Understand handling of dictionaries, sets, and basic if statements."
+      ],
+      [
+        "8週",
+        "Midterm exam period",
+        ""
+      ],
+      [
+        "2ndQ"
+      ],
+      [
+        "9週",
+        "Practice with if statements, for loops",
+        "Understand control statements and repetition, able to use them."
+      ],
+      [
+        "10週",
+        "while loops, functions(1)",
+        "Understand while loops, basic functions, and handling of external agencies."
+      ],
+      [
+        "11週",
+        "functions(2), Coding Conventions, exception handling",
+        "Understand functions and Coding Conventions"
+      ],
+      [
+        "12週",
+        "Exception handling, Debugging, Objective-Oriented Programming, classes",
+        "Understand the concepts of exception handling, debugging, OOP and handling of classes"
+      ],
+      [
+        "13週",
+        "modules, packages",
+        "Understand modules and packages."
+      ],
+      [
+        "14週",
+        "Adding packages, file handling",
+        "Understand packages, file handling, and CSV."
+      ],
+      [
+        "15週",
+        "Web Scraping",
+        "Understand Web Scraping."
+      ],
+      [
+        "16週",
+        "Final Exam",
+        ""
+      ]
+    ],
+    [
+      [
+        "分類",
+        "分野",
+        "学習内容",
+        "学習内容の到達目標",
+        "到達レベル",
+        "授業週"
+      ],
+      [
+        "基礎的能力",
+        "工学基礎",
+        "情報リテラシー",
+        "情報リテラシー",
+        "情報を適切に収集・処理・発信するための基礎的な知識を活用できる。",
+        "3",
+        ""
+      ],
+      [
+        "同一の問題に対し、それを解決できる複数のアルゴリズムが存在しうることを知っている。",
+        "3",
+        ""
+      ],
+      [
+        "与えられた基本的な問題を解くための適切なアルゴリズムを構築することができる。",
+        "3",
+        ""
+      ],
+      [
+        "任意のプログラミング言語を用いて、構築したアルゴリズムを実装できる。",
+        "3",
+        ""
+      ]
+    ],
+    [
+      [
+        "",
+        "Examination",
+        "Assignments",
+        "合計"
+      ],
+      [
+        "総合評価割合",
+        "60",
+        "40",
+        "100"
+      ],
+      [
+        "Basic Proficiency",
+        "30",
+        "20",
+        "50"
+      ],
+      [
+        "Specialized Proficiency",
+        "30",
+        "20",
+        "50"
+      ]
+    ]
+  ],
+  "name": "プログラミング応用",
+  "url": "https://syllabus.kosen-k.go.jp/Pages/PublicSyllabus?school_id=15&department_id=13&subject_code=30350&year=2022&lang=ja",
+  "department_id": "13",
+  "department": "電子工学科",
+  "year": 2025,
+  "course_id": "4181",
+  "subject_id": "181"
+}
